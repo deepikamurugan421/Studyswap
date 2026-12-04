@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StudySwap Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Book Your Study Session</h1>
+
+    <form onsubmit="alert('Booking submitted successfully!'); return false;">
+
+        <input type="text" placeholder="Student Name" required>
+        <br><br>
+
+        <input type="email" placeholder="Email Address" required>
+        <br><br>
+
+        <select required>
+            <option value="">Select Subject</option>
+            <option>Java</option>
+            <option>Web Development</option>
+            <option>Python</option>
+        </select>
+        <br><br>
+
+        <input type="date" required>
+        <br><br>
+
+        <button type="submit">Confirm Booking</button>
+
+    </form>
+
+    <br>
+    <a href="sessions.html">Back to Sessions</a>
+
+</body>
+</html>
